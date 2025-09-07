@@ -1,0 +1,7 @@
+Policy,PageFaults,DiskReferences,DirtyWrites
+MostOccupyingV2,3217,6129,2912
+MostOccupyingV1,3218,6135,2917
+LRU,3239,6248,3009
+Random,3571,6825,3254
+FIFO,3248,6278,3030
+PER,3629,6919,3290
